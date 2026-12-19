@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maheshwari Ghatage | MCA Student &amp; Aspiring IT Professional</title>
+<meta name="description" content="Portfolio of Maheshwari Ghatage, an MCA student with a foundation in Python, Java, web development and databases, seeking entry-level IT roles.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maheshwari Ghatage | MCA Student &amp; Aspiring IT Professional">
+<meta property="og:description" content="MCA student with a programming and software development foundation, seeking entry-level IT opportunities.">
+<meta property="og:image" content="profile.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f172a;--text:#334155;--muted:#64748b;--accent:#1d4ed8;--soft:#eff4ff;--line:#e2e8f0;--gray:#f8fafc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--navy);margin:0}
+section{padding:80px 0}
+.gray{background:var(--gray)}
+h2{font-size:1.9rem;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--navy);background:#fff;transition:.2s;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.p:hover{background:#1e40af;color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;color:var(--navy)}
+.links{display:flex;gap:22px;align-items:center;list-style:none;margin:0;padding:0}
+.links a{font-size:.9rem;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.links a.btn{color:#fff;padding:8px 16px}
+#menu{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--navy)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:2.8rem;line-height:1.15}
+.role{color:var(--accent);font-weight:600;font-size:1.25rem;margin:12px 0}
+.hero img{width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:16px;border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.08);justify-self:center}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.soc a{padding:9px 14px;font-size:.9rem}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;box-shadow:0 1px 2px rgba(15,23,42,.05);transition:.2s}
+.card:hover{box-shadow:0 6px 18px rgba(15,23,42,.08);transform:translateY(-2px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0}
+.tags li{font-size:.82rem;padding:3px 12px;border-radius:99px;background:var(--gray);border:1px solid var(--line)}
+.tags.b li{background:var(--soft);color:var(--accent);border-color:transparent;font-weight:500}
+.shotimg{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:8px;margin-bottom:16px}
+.shot{aspect-ratio:16/9;border:1px dashed #cbd5e1;border-radius:8px;background:var(--gray);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;margin-bottom:16px}
+details summary{cursor:pointer;font-weight:600;color:var(--accent);margin-top:12px}
+details ul{padding-left:20px;margin:8px 0}
+.ph{color:#94a3b8}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:.92rem;margin:16px 0}
+dt{color:var(--muted)}dd{margin:0;color:var(--navy);font-weight:500}
+.tl{border-left:2px solid var(--line);padding-left:28px;max-width:720px;list-style:none;margin:0}
+.tl li{position:relative;padding-bottom:30px}
+.tl li::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:#94a3b8;border:2px solid #fff}
+.tl li.now::before{background:var(--accent)}
+.tl small{color:var(--accent);font-weight:600}
+.cert img{max-height:150px;border:1px solid var(--line);border-radius:6px;margin-top:8px}
+.ach li{margin-bottom:14px;font-size:.93rem}.ach{list-style:none;padding:0;margin:14px 0 0}
+iframe{width:100%;height:640px;border:1px solid var(--line);border-radius:10px;margin-top:28px;background:#fff}
+form{display:grid;gap:14px}
+label{font-size:.88rem;font-weight:500;color:var(--navy)}
+input,textarea{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
+input:focus,textarea:focus{border-color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}.reveal.show{opacity:1;transform:none}
+@media(max-width:860px){
+ .hero,.two{grid-template-columns:1fr}.hero h1{font-size:2.2rem}
+ #menu{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:16px 20px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}
+ iframe{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card{transition:none}}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.6rem;color:var(--navy);line-height:1.2}.stats span{font-size:.85rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 18px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cgrid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.cc{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(15,23,42,.05);transition:.2s}
+.cc:hover{box-shadow:0 8px 20px rgba(15,23,42,.1);transform:translateY(-2px)}.cc[hidden]{display:none}
+.cc button{padding:0;border:0;background:var(--gray);cursor:zoom-in;display:block;width:100%}
+.cc img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line)}
+.cc .t{padding:14px 16px 18px}.cc small{color:var(--accent);font-weight:600;font-size:.78rem}
+.cc h3{font-size:.98rem;margin:2px 0 6px;line-height:1.35}.cc p{margin:0;font-size:.85rem;color:var(--muted)}
+dialog{border:0;border-radius:10px;padding:0;width:min(94vw,980px)}dialog::backdrop{background:rgba(15,23,42,.75)}
+dialog img{width:100%;display:block;max-height:80vh;object-fit:contain;background:#fff}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;font-weight:600;color:var(--navy);font-size:.92rem;border-bottom:1px solid var(--line)}
+.links a.active{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+ <a href="#home" class="logo">Maheshwari Ghatage</a>
+ <button id="menu" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+ <ul class="links" id="links">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+  <li><a href="#projects">Projects</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li>
+  <li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li>
+  <li><a class="btn p" href="resume.pdf" download>Download Resume</a></li>
+ </ul>
+</nav></header>
+<main>
+<section id="home"><div class="wrap hero">
+ <div>
+  <h1>Hi, I'm Maheshwari Ghatage</h1>
+  <p class="role">MCA Student | Aspiring IT Professional</p>
+  <p>I am an enthusiastic MCA student passionate about programming, software development and data analytics. I enjoy solving problems, developing practical projects and exploring new technologies. I am looking for an opportunity to begin my IT career and contribute to real-world projects.</p>
+  <p style="color:var(--muted);font-size:.9rem">Kolhapur, Maharashtra</p>
+  <div class="row"><a class="btn p" href="resume.pdf" download>Download Resume</a><a class="btn" href="#projects">View My Projects</a></div>
+  <div class="stats"><div><b>8.73</b><span>MCA CGPA</span></div><div><b>4</b><span>Projects</span></div><div><b>1</b><span>Paper presented</span></div><div><b>12</b><span>Certificates</span></div></div>
+  <div class="row soc">
+   <a class="btn" href="https://www.linkedin.com/in/maheshwari-ghatage" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+   <a class="btn" href="https://github.com/maheshwarighatage04-png" target="_blank" rel="noopener noreferrer">GitHub</a>
+   <a class="btn" href="mailto:maheshwarighatage04@gmail.com">Email</a>
+  </div>
+ </div>
+ <img src="profile.jpg" alt="Portrait of Maheshwari Ghatage" width="320" height="320">
+</div></section>
+
+<section id="about" class="gray"><div class="wrap reveal">
+ <h2>About me</h2><div style="max-width:760px">
+ <p>I am pursuing a Master of Computer Applications (MCA) with a strong interest in software development. My coursework and projects have given me a working foundation in Python, Java, web technologies and relational and cloud databases.</p>
+ <p>I have built academic projects including a mobile grievance platform and a record-management system, and I took part in Smart India Hackathon 2026 as Team MinStone. I also presented a research paper on the grievance platform at ICSTIM 2026. These projects taught me to analyse requirements, test, debug and work in a team.</p>
+ <p>I like breaking problems into small steps and keep learning through workshops and online courses. My goal is to join a team as a fresher, learn from experienced engineers and grow into a dependable software professional.</p></div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+ <h2>Technical skills</h2><p class="sub">Technologies I have used in coursework and projects.</p>
+ <div class="grid">
+  <div class="card"><h3>Programming</h3><ul class="tags"><li>Python</li><li>Java</li></ul></div>
+  <div class="card"><h3>Web Technologies</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+  <div class="card"><h3>Databases</h3><ul class="tags"><li>SQL</li><li>SQLite</li><li>Firebase</li><li>Cloud Firestore</li></ul></div>
+  <div class="card"><h3>Python Libraries and Data Analytics</h3><ul class="tags"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-learn</li></ul></div>
+  <div class="card"><h3>Frameworks and Tools</h3><ul class="tags"><li>Flutter</li><li>Git</li><li>GitHub</li><li>VS Code</li></ul></div>
+  <div class="card"><h3>Additional Interests</h3><ul class="tags"><li>Data Analytics</li><li>Machine Learning</li><li>Software Testing</li><li>Artificial Intelligence</li></ul></div>
+ </div>
+</div></section>
+
+<section id="projects" class="gray"><div class="wrap reveal">
+ <h2>Projects</h2><p class="sub">Academic and hackathon projects.</p>
+ <div class="grid">
+  <article class="card"><img class="shotimg" src="projects/grievance.svg" alt="Project overview graphic" loading="lazy">
+   <h3>Mobile-Based Public Grievance Redressal Platform</h3>
+   <ul class="tags b"><li>Flutter</li><li>Firebase</li><li>Cloud Firestore</li></ul>
+   <p>A mobile application that helps citizens submit public complaints and track their status. It provides administrative and department-level complaint management.</p>
+   <details><summary>View details</summary><ul><li>User registration and authentication</li><li>Complaint submission</li><li>Complaint tracking</li><li>Department-wise complaint management</li><li>Admin dashboard</li><li>Officer dashboard</li><li>AI-based complaint categorization and department routing</li></ul><p><strong>What I worked on:</strong> Developed the mobile platform for registering grievances and monitoring status updates. Implemented an AI chatbot for complaint categorization, analysis and tracking, and performed UI testing and debugging.</p></details>
+   <!-- <a class="btn" href="YOUR-REPO-URL">GitHub</a> -->
+  </article>
+  <article class="card"><img class="shotimg" src="projects/egoshala.svg" alt="Project overview graphic" loading="lazy">
+   <h3>E-Goshala Welfare Platform</h3>
+   <ul class="tags b"><li>Python</li><li>SQLite</li></ul>
+   <p>A platform for managing cow-related records using database operations.</p>
+   <details><summary>View details</summary><ul><li>Create records</li><li>Read records</li><li>Update records</li><li>Delete records</li><li>SQLite database management</li></ul><p><strong>What I worked on:</strong> Built the platform for managing cow records for welfare tracking and data analysis. Implemented complete CRUD functionality and structured the SQLite database for error-free record maintenance.</p></details>
+  </article>
+  <article class="card"><img class="shotimg" src="projects/sanskrit.svg" alt="Project overview graphic" loading="lazy">
+   <h3>AI Sanskrit Learning Platform</h3>
+   <ul class="tags b"><li>Python</li><li>Anthropic Claude API</li></ul>
+   <p>An interactive, AI-based Python platform to help users learn Sanskrit grammar and vocabulary.</p>
+   <details><summary>View details</summary><ul><li>Requirement analysis</li><li>REST API integration</li><li>Application support and debugging</li></ul><p><strong>What I worked on:</strong> Conducted requirement analysis, integrated REST APIs, and provided ongoing application support and debugging.</p></details>
+  </article>
+  <article class="card"><img class="shotimg" src="projects/landslide.svg" alt="Project overview graphic" loading="lazy">
+   <h3>AI-Based Early Warning and Landslide Risk Monitoring System</h3>
+   <ul class="tags b"><li>Smart India Hackathon 2026</li></ul>
+   <p>A hackathon project exploring AI-based early warning and landslide risk monitoring for the North Eastern Region of India.</p>
+   <details><summary>View details</summary>
+    <dl><dt>Event</dt><dd>Smart India Hackathon 2026</dd><dt>Team</dt><dd>Team MinStone</dd><dt>Problem statement</dt><dd>SIH26001</dd><dt>Theme</dt><dd>Disaster Management</dd></dl>
+    <p><strong>My contribution:</strong> <span class="ph">[Add your personal contribution here.]</span></p></details>
+  </article>
+ </div>
+</div></section>
+
+<section id="research"><div class="wrap reveal">
+ <h2>Research paper</h2>
+ <article class="card" style="max-width:780px">
+  <h3>A Mobile-Based Public Grievance Redressal System Using Flutter and Firebase</h3>
+  <dl>
+   <dt>Authors</dt><dd>Maheshwari Suresh Ghatage</dd>
+   <dt>Presented at</dt><dd>International Conference on Sustainable Technologies, Innovation and Management (ICSTIM 2026), Bangalore Technological Institute, Bengaluru</dd>
+   <dt>Date</dt><dd>29 October 2026</dd>
+   <dt>ISBN</dt><dd>978-93-5933-963-4</dd>
+   <dt>Status</dt><dd>Presented (Certificate of Presentation)</dd>
+  </dl>
+  <p class="ph">[Paste your abstract here. Use 3 to 5 sentences.]</p>
+  <ul class="tags"><li>Flutter</li><li>Firebase</li><li>Grievance redressal</li></ul>
+  <a class="btn" href="certs/icstim-2026-presentation.jpg" target="_blank" rel="noopener noreferrer">View presentation certificate</a>
+ </article>
+</div></section>
+
+<section id="education" class="gray"><div class="wrap reveal">
+ <h2>Education</h2><br>
+ <ol class="tl">
+  <li class="now"><small>Expected 2027</small><h3>Master of Computer Applications (MCA)</h3>SVERI's College of Engineering, Pandharpur<br><span style="color:var(--muted);font-size:.9rem">Currently in 2nd year. Punyashlok Ahilyadevi Holkar University, Solapur. CGPA: 8.73</span></li>
+  <li><small>2025</small><h3>Bachelor of Computer Applications (BCA)</h3>The New College, Kolhapur<br><span style="color:var(--muted);font-size:.9rem">CGPA: 7.23</span></li>
+  <li><small>2022</small><h3>Higher Secondary Certificate (HSC)</h3>Devchand College, Arjunnagar<br><span style="color:var(--muted);font-size:.9rem">Percentage: 79.83%</span></li>
+  <li><small>2020</small><h3>Secondary School Certificate (SSC)</h3>Mohanlal Doshi Vidyalaya, Arjunnagar<br><span style="color:var(--muted);font-size:.9rem">Percentage: 77.00%</span></li>
+ </ol>
+</div></section>
+
+<section id="achievements"><div class="wrap reveal">
+ <h2>Certifications and achievements</h2><p class="sub">Select a certificate to view it full size.</p>
+ <div class="chips" role="group" aria-label="Filter">
+  <button class="chip" aria-pressed="true" data-f="all">All</button>
+  <button class="chip" aria-pressed="false" data-f="Certifications">Certifications</button>
+  <button class="chip" aria-pressed="false" data-f="Workshops">Workshops</button>
+  <button class="chip" aria-pressed="false" data-f="Hackathons">Hackathons</button>
+  <button class="chip" aria-pressed="false" data-f="Co-curricular">Co-curricular</button>
+ </div>
+ <div class="cgrid">
+  <article class="cc" data-c="Certifications"><button type="button" data-full="certs/icstim-2026-presentation.jpg" data-title="Certificate of Presentation: ICSTIM 2026" aria-label="View Certificate of Presentation: ICSTIM 2026 certificate"><img src="certs/icstim-2026-presentation.jpg" alt="Certificate of Presentation: ICSTIM 2026 certificate" loading="lazy"></button><div class="t"><small>Certifications</small><h3>Certificate of Presentation: ICSTIM 2026</h3><p>Presented a research paper at the International Conference on Sustainable Technologies, Innovation and Management, Bengaluru (29 October 2026).</p></div></article>
+  <article class="cc" data-c="Certifications"><button type="button" data-full="certs/nptel-advanced-computer-architecture.jpg" data-title="NPTEL Elite: Advanced Computer Architecture" aria-label="View NPTEL Elite: Advanced Computer Architecture certificate"><img src="certs/nptel-advanced-computer-architecture.jpg" alt="NPTEL Elite: Advanced Computer Architecture certificate" loading="lazy"></button><div class="t"><small>Certifications</small><h3>NPTEL Elite: Advanced Computer Architecture</h3><p>IIT Madras, January to April 2026. Consolidated score: 78%.</p></div></article>
+  <article class="cc" data-c="Certifications"><button type="button" data-full="certs/codechef-practice-arrays.jpg" data-title="CodeChef: Practice Arrays" aria-label="View CodeChef: Practice Arrays certificate"><img src="certs/codechef-practice-arrays.jpg" alt="CodeChef: Practice Arrays certificate" loading="lazy"></button><div class="t"><small>Certifications</small><h3>CodeChef: Practice Arrays</h3><p>Completed all practice problems (6 March 2026).</p></div></article>
+  <article class="cc" data-c="Certifications"><button type="button" data-full="certs/codechef-practice-python.jpg" data-title="CodeChef: Practice Python" aria-label="View CodeChef: Practice Python certificate"><img src="certs/codechef-practice-python.jpg" alt="CodeChef: Practice Python certificate" loading="lazy"></button><div class="t"><small>Certifications</small><h3>CodeChef: Practice Python</h3><p>Completed all practice problems (16 April 2026).</p></div></article>
+  <article class="cc" data-c="Certifications"><button type="button" data-full="certs/codechef-learn-r.jpg" data-title="CodeChef: Learn R Programming" aria-label="View CodeChef: Learn R Programming certificate"><img src="certs/codechef-learn-r.jpg" alt="CodeChef: Learn R Programming certificate" loading="lazy"></button><div class="t"><small>Certifications</small><h3>CodeChef: Learn R Programming</h3><p>Completed all lessons and projects (15 October 2026).</p></div></article>
+  <article class="cc" data-c="Workshops"><button type="button" data-full="certs/fourise-java-full-stack-workshop.jpg" data-title="Java Full Stack Development Workshop" aria-label="View Java Full Stack Development Workshop certificate"><img src="certs/fourise-java-full-stack-workshop.jpg" alt="Java Full Stack Development Workshop certificate" loading="lazy"></button><div class="t"><small>Workshops</small><h3>Java Full Stack Development Workshop</h3><p>6-day workshop by Fourise Software Solutions Pvt. Ltd., 31 March to 5 April 2026.</p></div></article>
+  <article class="cc" data-c="Workshops"><button type="button" data-full="certs/coyolia-cloud-computing-session.jpg" data-title="Cloud Computing Session" aria-label="View Cloud Computing Session certificate"><img src="certs/coyolia-cloud-computing-session.jpg" alt="Cloud Computing Session certificate" loading="lazy"></button><div class="t"><small>Workshops</small><h3>Cloud Computing Session</h3><p>Certificate of Participation, Coyolia Technologies (2026).</p></div></article>
+  <article class="cc" data-c="Hackathons"><button type="button" data-full="certs/sveri-internal-sih-2026.jpg" data-title="SVERI's Internal Smart India Hackathon 2026" aria-label="View SVERI's Internal Smart India Hackathon 2026 certificate"><img src="certs/sveri-internal-sih-2026.jpg" alt="SVERI's Internal Smart India Hackathon 2026 certificate" loading="lazy"></button><div class="t"><small>Hackathons</small><h3>SVERI's Internal Smart India Hackathon 2026</h3><p>Participant (15 September 2026). Prerequisite round for Smart India Hackathon 2026 participation.</p></div></article>
+  <article class="cc" data-c="Hackathons"><button type="button" data-full="certs/code2create-2026-pre-sih.jpg" data-title="Code2Create 2026: Pre-SIH Ideathon" aria-label="View Code2Create 2026: Pre-SIH Ideathon certificate"><img src="certs/code2create-2026-pre-sih.jpg" alt="Code2Create 2026: Pre-SIH Ideathon certificate" loading="lazy"></button><div class="t"><small>Hackathons</small><h3>Code2Create 2026: Pre-SIH Ideathon</h3><p>Participant. Organised by the MCA Department with IIC &amp; MCASA, SVERI's College of Engineering (10 September 2026).</p></div></article>
+  <article class="cc" data-c="Hackathons"><button type="button" data-full="certs/chakravyuh-2-certificate.jpg" data-title="CHAKRAVYUH 2.0 National Level Hackathon" aria-label="View CHAKRAVYUH 2.0 National Level Hackathon certificate"><img src="certs/chakravyuh-2-certificate.jpg" alt="CHAKRAVYUH 2.0 National Level Hackathon certificate" loading="lazy"></button><div class="t"><small>Hackathons</small><h3>CHAKRAVYUH 2.0 National Level Hackathon</h3><p>Presented a Web Development project at the 36-hour hackathon, SVERI's College of Engineering (9 to 11 March 2026).</p></div></article>
+  <article class="cc" data-c="Co-curricular"><button type="button" data-full="certs/guinness-world-records-participation.jpg" data-title="Guinness World Records: Certificate of Participation" aria-label="View Guinness World Records: Certificate of Participation certificate"><img src="certs/guinness-world-records-participation.jpg" alt="Guinness World Records: Certificate of Participation certificate" loading="lazy"></button><div class="t"><small>Co-curricular</small><h3>Guinness World Records: Certificate of Participation</h3><p>Took part in the largest Lavani dance (573 participants), Shivaji Stadium, Kolhapur, 31 January 2016.</p></div></article>
+  <article class="cc" data-c="Co-curricular"><button type="button" data-full="certs/sangeet-visharad-bharatnatyam.jpg" data-title="Sangeet Visharad (Bharatnatyam), Second Division" aria-label="View Sangeet Visharad (Bharatnatyam), Second Division certificate"><img src="certs/sangeet-visharad-bharatnatyam.jpg" alt="Sangeet Visharad (Bharatnatyam), Second Division certificate" loading="lazy"></button><div class="t"><small>Co-curricular</small><h3>Sangeet Visharad (Bharatnatyam), Second Division</h3><p>Akhil Bhartiya Gandharva Mahavidyalaya Mandal, Mumbai (November 2022).</p></div></article>
+ </div>
+ <dialog id="dlg"><div class="dh"><span id="dt"></span><button type="button" class="btn" id="dc">Close</button></div><img id="di" alt=""></dialog>
+</div></section>
+
+<section id="resume" class="gray"><div class="wrap reveal">
+ <h2>Resume</h2><p class="sub">Replace resume.pdf with your latest version at any time.</p>
+ <div class="row" style="margin-top:0"><a class="btn p" href="resume.pdf" download>Download Resume</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a></div>
+ <iframe title="Resume preview" src="resume.pdf#view=FitH" loading="lazy"></iframe>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+ <h2>Contact</h2><p class="sub">I am open to entry-level IT roles. Send me a message.</p>
+ <div class="two">
+  <ul style="list-style:none;padding:0;margin:0;display:grid;gap:14px;align-content:start">
+   <li><a href="mailto:maheshwarighatage04@gmail.com">maheshwarighatage04@gmail.com</a></li>
+   <li><a href="https://www.linkedin.com/in/maheshwari-ghatage" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
+   <li><a href="https://github.com/maheshwarighatage04-png" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
+   <li>Kolhapur, Maharashtra</li>
+  </ul>
+  <!-- To receive messages directly: create a form at formspree.io and put its URL below as the action, then remove the script's mailto handler. -->
+  <form id="cf" action="" method="post">
+   <label>Name<input name="name" required autocomplete="name"></label>
+   <label>Email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Subject<input name="subject" required></label>
+   <label>Message<textarea name="message" rows="5" required></textarea></label>
+   <button class="btn p" type="submit">Send message</button>
+  </form>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="yr"></span> Maheshwari Ghatage</span><a href="#home">Back to top</a></div></footer>
+<script>
+const m=document.getElementById('menu'),l=document.getElementById('links');
+m.onclick=()=>m.setAttribute('aria-expanded',l.classList.toggle('open'));
+l.onclick=e=>{if(e.target.tagName==='A')l.classList.remove('open')};
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.08}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('show'));
+const f=document.getElementById('cf');
+f.addEventListener('submit',e=>{
+ if(f.getAttribute('action'))return; // real endpoint configured
+ e.preventDefault();const d=new FormData(f);
+ location.href='mailto:maheshwarighatage04@gmail.com?subject='+encodeURIComponent(d.get('subject'))+'&body='+encodeURIComponent(d.get('message')+'\n\nFrom: '+d.get('name')+' ('+d.get('email')+')');
+});
+
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('.cc').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f);
+});
+const dlg=document.getElementById('dlg');
+document.querySelectorAll('.cc button').forEach(b=>b.onclick=()=>{document.getElementById('di').src=b.dataset.full;document.getElementById('di').alt=b.dataset.title;document.getElementById('dt').textContent=b.dataset.title;dlg.showModal()});
+document.getElementById('dc').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const navA=[...document.querySelectorAll('.links a[href^="#"]:not(.btn)')];
+if('IntersectionObserver'in window){const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+ navA.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));t&&so.observe(t)})}
+</script>
+</body>
+</html>
